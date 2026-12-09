@@ -34,4 +34,4 @@ If an app misbehaves, switch a check off.
 
 ## License
 
-GPL-3.0.
+Copyright (C) 2026 Najip Ali Munajat. Licensed under the GNU General Public License v3.0 (see [LICENSE](LICENSE)).
