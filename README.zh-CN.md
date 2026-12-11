@@ -11,7 +11,7 @@
 StrongBoxGone 让检测器在你的手机上找不到 StrongBox，但仅限你挑选的应用。其他所有应用以及系统仍使用真实的硬件 StrongBox，设备完整性不受影响。
 
 <p align="center">
-  <img src="assets/screenshot.png" width="300" alt="StrongBoxGone WebUI：四项检查与按应用的范围列表">
+  <img src="assets/screenshot.png" width="300" alt="StrongBoxGone WebUI：启用状态、四项检查，以及按应用范围的应用标签页">
 </p>
 
 ## 功能

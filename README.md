@@ -11,7 +11,7 @@
 StrongBoxGone makes a detector find **no StrongBox** on your phone, but only for the apps you pick. Every other app, and the system, still use the real hardware StrongBox, so device integrity is unaffected.
 
 <p align="center">
-  <img src="assets/screenshot.png" width="300" alt="The StrongBoxGone WebUI: four checks and the per-app scope list">
+  <img src="assets/screenshot.png" width="300" alt="The StrongBoxGone WebUI: the armed status, the four checks, and the per-app Apps tab">
 </p>
 
 ## Features
