@@ -1,8 +1,14 @@
 <p align="center">
-  <img src="assets/logo.png" width="112" alt="StrongBoxGone logo">
+  <img src="assets/logo.png" width="128" alt="StrongBoxGone logo">
 </p>
 
 <h1 align="center">StrongBoxGone</h1>
+
+<p align="center">
+  <a href="https://github.com/Najip/StrongBoxGone/releases"><img src="https://img.shields.io/github/v/release/Najip/StrongBoxGone?include_prereleases&label=release" alt="release"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/Najip/StrongBoxGone" alt="license"></a>
+  <img src="https://img.shields.io/badge/root-KernelSU%20%7C%20APatch%20%7C%20Magisk-3d85f8" alt="root">
+</p>
 
 <p align="center">Hide StrongBox from the apps you choose — the system keeps it, so Play Integrity stays on <code>DEVICE</code>.</p>
 
@@ -10,9 +16,12 @@
 
 StrongBoxGone makes a detector find **no StrongBox** on your phone, but only for the apps you pick. Every other app, and the system, still use the real hardware StrongBox, so device integrity is unaffected.
 
-<p align="center">
-  <img src="assets/screenshot.png" width="300" alt="The StrongBoxGone WebUI: the armed status, the four checks, and the per-app Apps tab">
-</p>
+<table align="center">
+  <tr>
+    <td><img src="assets/strongbox.png" width="280" alt="StrongBox tab: armed, four checks live"></td>
+    <td><img src="assets/apps.png" width="280" alt="Apps tab: per-app scope"></td>
+  </tr>
+</table>
 
 ## Features
 

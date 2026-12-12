@@ -1,8 +1,14 @@
 <p align="center">
-  <img src="assets/logo.png" width="112" alt="StrongBoxGone logo">
+  <img src="assets/logo.png" width="128" alt="StrongBoxGone logo">
 </p>
 
 <h1 align="center">StrongBoxGone</h1>
+
+<p align="center">
+  <a href="https://github.com/Najip/StrongBoxGone/releases"><img src="https://img.shields.io/github/v/release/Najip/StrongBoxGone?include_prereleases&label=release" alt="release"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/Najip/StrongBoxGone" alt="license"></a>
+  <img src="https://img.shields.io/badge/root-KernelSU%20%7C%20APatch%20%7C%20Magisk-3d85f8" alt="root">
+</p>
 
 <p align="center">仅对你选择的应用隐藏 StrongBox——系统仍然保留它，所以 Play Integrity 保持 <code>DEVICE</code>。</p>
 
@@ -10,9 +16,12 @@
 
 StrongBoxGone 让检测器在你的手机上找不到 StrongBox，但仅限你挑选的应用。其他所有应用以及系统仍使用真实的硬件 StrongBox，设备完整性不受影响。
 
-<p align="center">
-  <img src="assets/screenshot.png" width="300" alt="StrongBoxGone WebUI：启用状态、四项检查，以及按应用范围的应用标签页">
-</p>
+<table align="center">
+  <tr>
+    <td><img src="assets/strongbox.png" width="280" alt="StrongBox 页：已启用，四项检查生效"></td>
+    <td><img src="assets/apps.png" width="280" alt="应用页：按应用范围"></td>
+  </tr>
+</table>
 
 ## 功能
 
